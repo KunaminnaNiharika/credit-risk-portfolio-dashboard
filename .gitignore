@@ -1,0 +1,12 @@
+# Raw data is too big for GitHub (137 MB; GitHub's file limit is 100 MB)
+data/*.csv
+!data/sample_1000.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# Power BI / Office temporary files
+*.pbix.bak
+~$*
